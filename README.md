@@ -23,10 +23,6 @@
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat&logo=next.js&logoColor=white) ![SwiftUI](https://img.shields.io/badge/-SwiftUI-F05138?style=flat&logo=swift&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Claude](https://img.shields.io/badge/-Claude-000?style=flat&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/-Codex-000?style=flat&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/-Cursor-000?style=flat&logo=cursor&logoColor=white)
 
-### GitHub Activity
-
-![GitHub Activity Graph](https://ghchart.rshah.org/johrld)
-
 ### Beyond Code
 
 - 🏄 Kitesurfer & ocean lover
